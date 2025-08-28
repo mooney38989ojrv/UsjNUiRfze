@@ -1,0 +1,15 @@
+import random
+
+def random_number():
+    return random.randint(1, 100)
+
+def is_even(num):
+    return num % 2 == 0
+
+if __name__ == "__main__":
+    random_num = random_number()
+
+    if is_even(random_num):
+        print(f"{random_num} is an even number")
+    else:
+        print(f"{random_num} is an odd number")
